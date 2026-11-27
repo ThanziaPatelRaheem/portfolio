@@ -463,11 +463,14 @@ header.nav-open .nav {
 /* Work Eligibility & Availability */
 
 .work-eligibility {
+  width: 100%;
+  max-width: 850px;
+  min-width: 0;
   background: var(--light-color-primary);
   border: 1px solid var(--light-color-secondary);
   border-radius: 8px;
   padding: 1.25em;
-  margin-block: 2em 1.5em;
+  margin: 1.5em auto 0;
   text-align: left;
 }
 
@@ -552,7 +555,7 @@ header.nav-open .nav {
 .about-connect {
   display: flex;
   justify-content: center;
-  margin-block: 1.5em 0;
+  margin-block: 0.5em 0;
 }
 
 .about-connect a {
@@ -1344,6 +1347,7 @@ footer {
   }
 
   .work-eligibility {
+    max-width: 900px;
     padding: 2em;
   }
 }
